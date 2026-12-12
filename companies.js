@@ -689,7 +689,7 @@ window.FLY_COMPANIES = {
       "caz-sofi":{name:"SoFi partnership announcement",url:"https://investors.sofi.com/news/news-details/2026/SoFi-Expands-Access-to-Private-Markets-with-Funds-From-CAZ-Investments-and-AngelList-Asset-Management/default.aspx",note:"Third-party confirmation of distribution expansion."},
       "caz-uh":{name:"University of Houston Career Center",url:"https://careercenter.bauer.uh.edu/companies/caz-investments/jobs/",note:"Independent current recruiting signal."}
     }
-  }
+  },
   commonspirit: {
   "name": "CommonSpirit Health",
   "aliases": [
