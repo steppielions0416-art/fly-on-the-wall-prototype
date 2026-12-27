@@ -1250,3 +1250,7 @@ body{
 /* Reviews is a direct link; the submenu remains accessible on hover/focus. */
 .nav-dropdown:hover .nav-dropdown-menu,.nav-dropdown:focus-within .nav-dropdown-menu{display:grid}
 .nav-dropdown-menu{top:100%}
+
+/* Keep the expanded product navigation visible and wrapping on narrow screens. */
+.main-nav.fly-global-nav{overflow:visible;min-width:0}
+@media(max-width:760px){.main-nav.fly-global-nav{flex:1 0 100%;justify-content:flex-start}}
